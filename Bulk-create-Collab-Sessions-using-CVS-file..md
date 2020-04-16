@@ -27,7 +27,7 @@ STUDENTID | STUDENTNAME | STUDENTEMAIL`
 COURSEID|STUDENTID
 ```
 
-* it should iterate course.csv and create a session using settings included in settings file, iterate files
+* it should iterate course.csv and create a session for each course found using settings included in settings file, enroll teachers as moderators and students as participants (relationship will be found in uploaded files).
 * It should create a session-creation.log with line items:
 ``` 
 <TIEMSTAMP> - Session: <SESSIONID>, <CREATED | FAIL >, for course <COURSENAME>
