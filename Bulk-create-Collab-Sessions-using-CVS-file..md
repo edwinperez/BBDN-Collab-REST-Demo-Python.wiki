@@ -8,11 +8,11 @@ As a Blackboard Collaborate Session Administrator, would like to batch generate 
 * Session's setting configuration should be externalize in a file for easy configuration.
 * API connection setting should be externalize for easy configuration.
 * CSV Format should have headers: 
-course.csv
+** course.csv
 `COURSEID | COURSENAME | TEACHERNAME | TEACHEREMAIL`
 
-student.csv
-`STUDENTID | STUDENTNAME | STUDENTEMAI`L
+** student.csv
+`STUDENTID | STUDENTNAME | STUDENTEMAIL`
 
-enrollment.csv
-* COURSEID|STUDENTID
+** enrollment.csv
+`COURSEID|STUDENTID`
