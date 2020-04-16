@@ -6,7 +6,7 @@ As a Blackboard Collaborate Session Administrator, would like to batch generate 
 * A shell scrip to accept a required flag for the location of the files: 
 > `command -d /path/to/my/files/`
 * shell script should accept optional flags to identify what file should be process.
-> `command -c -s -e`
+> `command -d /path/to/my/files/ -c -s -e`
 * Session's setting configuration should be externalize in a file for easy configuration.
 * API connection setting should be externalize for easy configuration.
 * Email template should be externalize for easy configuration.
