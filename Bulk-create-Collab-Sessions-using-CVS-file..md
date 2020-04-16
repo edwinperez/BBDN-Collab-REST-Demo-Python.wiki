@@ -3,18 +3,34 @@
 As a Blackboard Collaborate Session Administrator, would like to batch generate Blackboard Collaborate Session for each different course included in a predefined CSV file. It should also enroll faculty members as moderators and student as participants.
 
 ## High Level requirements:
-* A shell scrip to accept a flag for the location of the file for each file type: 
-
-`command -c /path/to/my/course.csv -s /path/to/my/student.csv -e /path/to/my/enrollment.csv`
+* A shell scrip to accept a required flag for the location of the files: 
+> `command -d /path/to/my/files/`
+* shell script should accept optional flags to identify what file should be process.
+> `command -c -s -e`
 * Session's setting configuration should be externalize in a file for easy configuration.
 * API connection setting should be externalize for easy configuration.
+* Email template should be externalize for easy configuration.
 * CSV Format should have headers: 
 
-⋅⋅* course.csv
-`COURSEID | COURSENAME | TEACHERNAME | TEACHEREMAIL`
+> course.csv
+```
+COURSEID | COURSENAME | TEACHERID | TEACHERNAME | TEACHEREMAIL'
+```
 
-⋅⋅* student.csv
-`STUDENTID | STUDENTNAME | STUDENTEMAIL`
+> student.csv
+```
+STUDENTID | STUDENTNAME | STUDENTEMAIL`
+```
 
-⋅⋅* enrollment.csv
-`COURSEID|STUDENTID`
+> enrollment.csv
+```
+COURSEID|STUDENTID
+```
+
+* it should iterate course.csv and create a session using settings included in settings file, iterate files
+* It should create a session-creation.log with line items:
+``` 
+<TIEMSTAMP> - Session: <SESSIONID>, <CREATED | FAIL >, for course <COURSENAME>
+<TIEMSTAMP> - Enrollment for Session: <SESSIONID>, User: <STUDENT | TEACHERID>, <CREATED | FAIL >, for course <COURSENAME>
+<TIEMSTAMP> - Session link: <SESSIONLINK>, to User: < STUDENTEMAIL | TEACHEREMAIL >, <SENT | FAIL >, for course <COURSENAME>
+```
