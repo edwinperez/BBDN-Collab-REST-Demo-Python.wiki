@@ -28,6 +28,7 @@ COURSEID|STUDENTID
 ```
 
 * it should iterate course.csv and create a session for each course found using settings included in settings file, enroll teachers as moderators and students as participants (relationship will be found in uploaded files).
+* it should send an email to teacher and student using email addresses included in student and courses files using email template file.
 * It should create a session-creation.log with line items:
 ``` 
 <TIEMSTAMP> - Session: <SESSIONID>, <CREATED | FAIL >, for course <COURSENAME>
